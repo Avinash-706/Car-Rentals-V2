@@ -189,7 +189,7 @@ unset($_SESSION['message']);
 <body>
     <div class="container">
         <?php if ($message): ?>
-            <div class="alert alert-info"><?php echo $message; ?></div>
+                <div class="alert alert-info"><?php echo $message; ?></div>
         <?php endif; ?>
         <form action="index.php" method="post" enctype="multipart/form-data">
             <?php include 'forms/header.php'; ?>

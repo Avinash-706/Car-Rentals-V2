@@ -24,11 +24,17 @@
 
 <div class="form-group">
     <label for="signature_image">Customer Signature (Image)</label>
-    <input type="file" name="signature_image" id="signature_image" accept="image/*">
-    <?php if (!empty($current_draft['signature_image'])): ?>
-        <div class="preview-image">
-            <img src="uploads/<?php echo $current_draft['signature_image']; ?>" alt="Signature" style="width: 100%;">
-            <small>Current: <?php echo $current_draft['signature_image']; ?></small>
-        </div>
-    <?php endif; ?>
+    <div class="file-upload">
+        <input type="file" name="signature_image" id="signature_image" accept="image/*">
+        <label for="signature_image" class="file-label">
+            <span class="camera-icon">📷</span>
+            <span class="file-text">Choose Image</span>
+        </label>
+        <?php if (!empty($current_draft['signature_image'])): ?>
+            <div class="preview-image">
+                <img src="uploads/<?php echo $current_draft['signature_image']; ?>" alt="Signature" style="width: 100%;">
+                <small>Current: <?php echo $current_draft['signature_image']; ?></small>
+            </div>
+        <?php endif; ?>
+    </div>
 </div>

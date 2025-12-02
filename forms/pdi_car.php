@@ -36,11 +36,17 @@
 
 <div class="form-group">
     <label for="engine_image">Engine Bay Image</label>
-    <input type="file" name="engine_image" id="engine_image" accept="image/*">
-    <?php if (!empty($current_draft['engine_image'])): ?>
-        <div class="preview-image">
-            <img src="uploads/<?php echo $current_draft['engine_image']; ?>" alt="Engine Bay" style="width: 100%;">
-            <small>Current: <?php echo $current_draft['engine_image']; ?></small>
-        </div>
-    <?php endif; ?>
+    <div class="file-upload">
+        <input type="file" name="engine_image" id="engine_image" accept="image/*">
+        <label for="engine_image" class="file-label">
+            <span class="camera-icon">📷</span>
+            <span class="file-text">Choose Image</span>
+        </label>
+        <?php if (!empty($current_draft['engine_image'])): ?>
+            <div class="preview-image">
+                <img src="uploads/<?php echo $current_draft['engine_image']; ?>" alt="Engine Bay" style="width: 100%;">
+                <small>Current: <?php echo $current_draft['engine_image']; ?></small>
+            </div>
+        <?php endif; ?>
+    </div>
 </div>
